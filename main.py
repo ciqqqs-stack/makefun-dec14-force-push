@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Write a single-line entry for a make.fun bounty."""
+"""Friday Force-Push Excuses: the agent's one-line confession.
+
+Confident first, apologetic second: the damage (three hours squashed
+into one commit called 'fix') is delivered as if it were a feature.
+Writes the line to entry.txt in MAKEFUN_OUTPUT_DIR or /output.
+"""
 import os
 from pathlib import Path
 
